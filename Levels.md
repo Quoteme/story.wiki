@@ -1,7 +1,7 @@
 ### How to create a new Level from a template
 
 1. Download [Tiled](https://www.mapeditor.org/)
-2. Download the folder "["/usr/lvl/garten"](https://github.com/Quoteme/story/tree/master/usr/lvl/garten) or [download the entire project](https://github.com/Quoteme/story/archive/master.zip) and extract the folder "usr/lvl/garten"
+2. Download the folder ["/usr/lvl/garten"](https://github.com/Quoteme/story/tree/master/usr/lvl/garten) or [download the entire project](https://github.com/Quoteme/story/archive/master.zip) and extract the folder "usr/lvl/garten"
 3. open "garten.json" in tiled
 4. you can change the size and everything of the map as you like
 
