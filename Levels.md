@@ -36,8 +36,8 @@ click on a tile, to set it's properties
 | Property | Effect |
 |----------|--------|
 | ```back``` | set the back-facing texture of this voxel to the tile with the specified id+1 (add one to the id) |
-| ```front```| analogue to back |
-| ```left```| analogue to back |
-| ```right```| analogue to back |
-| ```top```| analogue to back |
-| ```bottom```| analogue to back |
+| ```front``` | analogue to back |
+| ```left``` | analogue to back |
+| ```right``` | analogue to back |
+| ```top``` | analogue to back |
+| ```bottom``` | analogue to back |
