@@ -33,6 +33,7 @@ Here is a list about all the possible properties a layer can have:
 ##### Tiles
 ![These properties can be found when clicking on the tileset options button](https://i.imgur.com/Pv9Q2vt.png)
 click on a tile, to set it's properties
+
 | Property | Effect |
 |----------|--------|
 | ```back``` | set the back-facing texture of this voxel to the tile with the specified id+1 (add one to the id) |
