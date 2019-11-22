@@ -42,3 +42,7 @@ click on a tile, to set it's properties
 | ```right``` | analogue to back |
 | ```top``` | analogue to back |
 | ```bottom``` | analogue to back |
+
+### Preview your level
+1. store the folder with your level in "/usr/lvl/your_name"
+2. **todo**
