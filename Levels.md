@@ -1,0 +1,31 @@
+### How to create a new Level from a template
+
+1. Download [Tiled](https://www.mapeditor.org/)
+2. Download the folder "["/usr/lvl/garten"](https://github.com/Quoteme/story/tree/master/usr/lvl/garten) or [download the entire project](https://github.com/Quoteme/story/archive/master.zip) and extract the folder "usr/lvl/garten"
+3. open "garten.json" in tiled
+4. you can change the size and everything of the map as you like
+
+This is how it should look like:
+![Example](https://i.imgur.com/Be8uBNp.png)
+
+### Legend
+
+When using tiled and editing a layer, you may see that there are different user defined properties it can have.
+These are fundamental in order to use tiled not just as a 2D mapeditor, but in order to use it as a 3D voxel editor and more.
+Here is a list about all the possible properties a layer can have:
+
+##### Layers
+
+| Property | Effect |
+|----------|--------|
+| ```vox``` | define this layer as a voxel layer => all blocks in this layer will be added to the level |
+| ```collision``` | if this layer is a voxel, this determines at which z position it will be. The smaller, the further behind |
+| ```flat``` | define this layer as a flat layer => all tiles in this layer will be represented as flat 2D sprites (mutually exclusive with ```vox``` |
+| ```entityLayer``` | define this layer to store entities
+
+##### Entities
+| Property | Effect |
+|----------|--------|
+| ```obj``` | loads the obj file located at the relative path to the index.html file to represent this entity |
+| ```z``` | defines how far to the front this entity is |
+| ```aiGroup``` | defines which AI to use for this Entity |
