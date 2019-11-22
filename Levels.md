@@ -29,3 +29,15 @@ Here is a list about all the possible properties a layer can have:
 | ```obj``` | loads the obj file located at the relative path to the index.html file to represent this entity |
 | ```z``` | defines how far to the front this entity is |
 | ```aiGroup``` | defines which AI to use for this Entity |
+
+##### Tiles
+![These properties can be found when clicking on the tileset options button](https://i.imgur.com/Pv9Q2vt.png)
+click on a tile, to set it's properties
+| Property | Effect |
+|----------|--------|
+| ```back``` | set the back-facing texture of this voxel to the tile with the specified id+1 (add one to the id) |
+| ```front```| analogue to back |
+| ```left```| analogue to back |
+| ```right```| analogue to back |
+| ```top```| analogue to back |
+| ```bottom```| analogue to back |
