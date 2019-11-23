@@ -42,6 +42,7 @@ click on a tile, to set it's properties
 | ```right``` | analogue to back |
 | ```top``` | analogue to back |
 | ```bottom``` | analogue to back |
+| ```friction``` | 0 = no stopping, when entity stops walking, 1=stop immediatly after entity stops walking |
 
 ### Preview your level
 1. store the folder with your level in "/usr/lvl/your_name"
