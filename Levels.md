@@ -39,7 +39,6 @@ Here is a list about all the possible properties a layer can have:
 | ```groupHostile``` | ```[group]``` | will attack the specified groups |
 | ```groupBystander``` | ```[group]``` | ignores the specified groups |
 | ```groupAlly``` | ```[group]``` | will help if a specified group is attacked |
-| ```id``` | ```string``` | unique identification |
 | ```obj``` | ```url``` | loads the obj file located at the relative path to the index.html file to represent this entity |
 | ```z``` | ```float``` | defines how far to the front this entity is |
 
