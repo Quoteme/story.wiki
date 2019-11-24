@@ -30,11 +30,11 @@ Here is a list about all the possible properties a layer can have:
 | ```z``` | defines how far to the front this entity is |
 | ```aiGroup``` | defines which AI to use for this Entity |
 
-| Type | Effect |
-|------|--------|
-| ```player``` | (PC) is controllable by the player via keyboard/gamepad |
-| ```hostile``` | (NPC) will attack the player |
-| ```bystander``` | (NPC) does not attack |
+| Type | PC/NPC | Effect |
+|------|--------|--------|
+| ```player``` | PC | is controllable by the player via keyboard/gamepad |
+| ```hostile``` | NPC | will attack the player |
+| ```bystander``` | NPC | does not attack |
 
 ##### Tiles
 ![These properties can be found when clicking on the tileset options button](https://i.imgur.com/Pv9Q2vt.png)
