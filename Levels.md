@@ -33,7 +33,7 @@ Here is a list about all the possible properties a layer can have:
 |----------|-------|--------|
 | ```obj``` | ```url``` | loads the obj file located at the relative path to the index.html file to represent this entity |
 | ```z``` | ```float``` | defines how far to the front this entity is |
-| ```aiGroup``` | ```url``` defines which AI to use for this Entity |
+| ```aiGroup``` | ```url``` | defines which AI to use for this Entity |
 | ```npcGroupHostile``` | ```[name]``` | will attack the specified entities |
 | ```npcGroupBystander``` | ```[name]``` | ignores the specified entities |
 | ```npcGroupAlly``` | ```[name]``` | will help if a specified entity is attacked |
