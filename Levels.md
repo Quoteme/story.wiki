@@ -24,17 +24,19 @@ Here is a list about all the possible properties a layer can have:
 | ```entityLayer``` | define this layer to store entities
 
 ##### Entities
-| Property | Effect |
-|----------|--------|
-| ```obj``` | loads the obj file located at the relative path to the index.html file to represent this entity |
-| ```z``` | defines how far to the front this entity is |
-| ```aiGroup``` | defines which AI to use for this Entity |
+| Type | Effect |
+|------|--------|
+| ```PC``` | is controllable by the player via keyboard/gamepad |
+| ```NPC``` | Is controlled by it's aiGroup |
 
-| Type | PC/NPC | Effect |
-|------|--------|--------|
-| ```player``` | PC | is controllable by the player via keyboard/gamepad |
-| ```hostile``` | NPC | will attack the player |
-| ```bystander``` | NPC | does not attack |
+| Property | Value | Effect |
+|----------|-------|--------|
+| ```obj``` | ```url``` | loads the obj file located at the relative path to the index.html file to represent this entity |
+| ```z``` | ```float``` | defines how far to the front this entity is |
+| ```aiGroup``` | ```url``` defines which AI to use for this Entity |
+| ```npcGroupHostile``` | ```[name]``` | will attack the specified entities |
+| ```npcGroupBystander``` | ```[name]``` | ignores the specified entities |
+| ```npcGroupAlly``` | ```[name]``` | will help if a specified entity is attacked |
 
 ##### Tiles
 ![These properties can be found when clicking on the tileset options button](https://i.imgur.com/Pv9Q2vt.png)
