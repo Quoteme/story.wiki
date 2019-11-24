@@ -34,10 +34,11 @@ Here is a list about all the possible properties a layer can have:
 ###### User Properties
 | Property | Value | Effect |
 |----------|-------|--------|
-| ```aiGroup``` | ```url``` | defines which AI to use for this Entity |
-| ```aiGroupHostile``` | ```[id]``` | will attack the specified entities |
-| ```aiGroupBystander``` | ```[id]``` | ignores the specified entities |
-| ```aiGroupAlly``` | ```[id]``` | will help if a specified entity is attacked |
+| ```ai``` | ```url``` | loads the script from the url to use as an AI for this entity |
+| ```group``` | ```string``` | name of the group this entity belongs to |
+| ```groupHostile``` | ```[group]``` | will attack the specified groups |
+| ```groupBystander``` | ```[group]``` | ignores the specified groups |
+| ```groupAlly``` | ```[group]``` | will help if a specified group is attacked |
 | ```id``` | ```string``` | unique identification |
 | ```obj``` | ```url``` | loads the obj file located at the relative path to the index.html file to represent this entity |
 | ```z``` | ```float``` | defines how far to the front this entity is |
