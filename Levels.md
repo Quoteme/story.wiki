@@ -16,12 +16,12 @@ Here is a list about all the possible properties a layer can have:
 
 ##### Layers
 
-| Property | Effect |
-|----------|--------|
-| ```vox``` | define this layer as a voxel layer => all blocks in this layer will be added to the level |
-| ```collision``` | if this layer is a voxel, this determines at which z position it will be. The smaller, the further behind |
-| ```flat``` | define this layer as a flat layer => all tiles in this layer will be represented as flat 2D sprites (mutually exclusive with ```vox``` |
-| ```entityLayer``` | define this layer to store entities
+| Property | Type | Effect |
+|----------|------|--------|
+| ```vox``` | ```Null``` | define this layer as a voxel layer => all blocks in this layer will be added to the level |
+| ```collision``` | ```int``` | if this layer is a voxel, this determines at which z position it will be. The smaller, the further behind |
+| ```flat``` | ```Null``` | define this layer as a flat layer => all tiles in this layer will be represented as flat 2D sprites (mutually exclusive with ```vox``` |
+| ```entityLayer``` | ```Null``` | define this layer to store entities
 
 ##### Entities
 
@@ -32,7 +32,7 @@ Here is a list about all the possible properties a layer can have:
 | ```NPC``` | Is controlled by it's aiGroup |
 
 ###### User Properties
-| Property | Value | Effect |
+| Property | Type | Effect |
 |----------|-------|--------|
 | ```ai``` | ```url``` | loads the script from the url to use as an AI for this entity |
 | ```group``` | ```string``` | name of the group this entity belongs to |
