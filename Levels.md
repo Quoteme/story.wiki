@@ -46,15 +46,15 @@ Here is a list about all the possible properties a layer can have:
 ![These properties can be found when clicking on the tileset options button](https://i.imgur.com/Pv9Q2vt.png)
 click on a tile, to set it's properties
 
-| Property | Effect |
-|----------|--------|
-| ```back``` | set the back-facing texture of this voxel to the tile with the specified id+1 (add one to the id) |
-| ```front``` | analogue to back |
-| ```left``` | analogue to back |
-| ```right``` | analogue to back |
-| ```top``` | analogue to back |
-| ```bottom``` | analogue to back |
-| ```friction``` | 0 = no stopping, when entity stops walking, 1=stop immediatly after entity stops walking |
+| Property | Type | Effect |
+|----------|------|--------|
+| ```back``` | ```int``` | set the back-facing texture of this voxel to the tile with the specified id+1 (add one to the id) |
+| ```front``` | ```int``` | analogue to back |
+| ```left``` | ```int``` | analogue to back |
+| ```right``` | ```int``` | analogue to back |
+| ```top``` | ```int``` | analogue to back |
+| ```bottom``` | ```int``` | analogue to back |
+| ```friction``` | ```float``` | 0 = no stopping, when entity stops walking, 1=stop immediatly after entity stops walking |
 
 ### Preview your level
 1. store the folder with your level in "/usr/lvl/your_name"
